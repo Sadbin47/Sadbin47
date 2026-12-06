@@ -1,7 +1,7 @@
 > *"Someday, It Will Happen"*
 
 ### About Me
-- **3rd Year Computer Science & Engineering Student**
+- **4th Year Computer Science & Engineering Student**
 - Passionate about **Open Source, Linux, Coding, Configuring, and Theming!**
 - **VS Code** Enjoyer & Vibing to Music
 
